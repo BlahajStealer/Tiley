@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Googa\\source\\repos\\project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|C:\\Users\\Googa\\source\\repos\\project\\project\\FileSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|solutionrelative:project\\FileSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|C:\\Users\\Googa\\source\\repos\\project\\project\\FileSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|solutionrelative:project\\FileSystem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|C:\\Users\\Googa\\source\\repos\\project\\project\\project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|solutionrelative:project\\project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|C:\\Users\\Googa\\source\\repos\\project\\project\\Errors.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6524E5A9-B8B1-4584-A9E9-31F894AC5E03}|project\\project.vcxproj|solutionrelative:project\\Errors.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Errors.txt",
+              "DocumentMoniker": "C:\\Users\\Googa\\source\\repos\\project\\project\\Errors.txt",
+              "RelativeDocumentMoniker": "project\\Errors.txt",
+              "ToolTip": "C:\\Users\\Googa\\source\\repos\\project\\project\\Errors.txt",
+              "RelativeToolTip": "project\\Errors.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-14T12:54:19.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileSystem.cpp",
+              "DocumentMoniker": "C:\\Users\\Googa\\source\\repos\\project\\project\\FileSystem.cpp",
+              "RelativeDocumentMoniker": "project\\FileSystem.cpp",
+              "ToolTip": "C:\\Users\\Googa\\source\\repos\\project\\project\\FileSystem.cpp*",
+              "RelativeToolTip": "project\\FileSystem.cpp*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:46:11.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileSystem.h",
+              "DocumentMoniker": "C:\\Users\\Googa\\source\\repos\\project\\project\\FileSystem.h",
+              "RelativeDocumentMoniker": "project\\FileSystem.h",
+              "ToolTip": "C:\\Users\\Googa\\source\\repos\\project\\project\\FileSystem.h",
+              "RelativeToolTip": "project\\FileSystem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-14T12:39:22.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "project.cpp",
+              "DocumentMoniker": "C:\\Users\\Googa\\source\\repos\\project\\project\\project.cpp",
+              "RelativeDocumentMoniker": "project\\project.cpp",
+              "ToolTip": "C:\\Users\\Googa\\source\\repos\\project\\project\\project.cpp",
+              "RelativeToolTip": "project\\project.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T12:36:03.222Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
